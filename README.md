@@ -1,5 +1,4 @@
-# Document-Intelligence
-AI-Powered Document Intelligence System
+
 
 Document Intelligence – PDF Extraction and Summary
 
